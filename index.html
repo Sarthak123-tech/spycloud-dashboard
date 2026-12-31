@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPYCLOUD | Hosting Dashboard</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#0b1020;color:#f4f5fa}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:240px;
+background:#11182a;padding:25px 17px;border-right:1px solid #263149}
+.brand{font-size:25px;font-weight:900;color:#a78bfa;margin-bottom:38px}
+.brand span{color:white}
+.nav{display:block;text-decoration:none;color:#aab4c8;padding:14px;
+margin:7px 0;border-radius:9px;font-size:14px}
+.nav.active,.nav:hover{background:#30254d;color:#c4b5fd}
+.main{margin-left:240px;padding:30px;max-width:1500px}
+.top{display:flex;justify-content:space-between;align-items:center;
+gap:15px;margin-bottom:30px}
+.top h1{font-size:25px}
+.tag{background:#28213f;color:#c4b5fd;padding:8px 12px;
+border-radius:20px;font-size:12px}
+.welcome{background:linear-gradient(120deg,#28204b,#172b46);
+padding:27px;border:1px solid #493a6b;border-radius:15px;margin-bottom:25px}
+.welcome h2{font-size:23px;margin-bottom:9px}
+.muted{color:#9ba8bf;font-size:13px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:25px}
+.card{background:#151e31;border:1px solid #26344d;
+border-radius:13px;padding:20px}
+.card .icon{font-size:23px;margin-bottom:15px}
+.card h3{font-size:25px;margin:8px 0}
+.card p{font-size:12px;color:#9ba8bf}
+.section{font-size:18px;margin:25px 0 15px}
+.server{background:#151e31;border:1px solid #26344d;
+border-radius:13px;padding:20px;margin-bottom:13px}
+.server-head{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.server h3{font-size:16px;margin-bottom:7px}
+.status{color:#86efac;background:#163326;padding:6px 10px;
+border-radius:20px;font-size:11px}
+.offline{color:#fca5a5;background:#402326}
+.details{display:flex;gap:25px;flex-wrap:wrap;margin-top:17px}
+.details span{font-size:12px;color:#aab4c8}
+.admin{margin-top:25px;background:#151e31;border:1px solid #26344d;
+padding:20px;border-radius:13px}
+button{background:#8b5cf6;color:white;border:0;padding:11px 16px;
+border-radius:8px;cursor:pointer;font-weight:bold;margin-top:14px}
+button:hover{background:#7042d7}
+.footer{text-align:center;color:#78849b;font-size:12px;margin-top:35px}
+@media(max-width:900px){
+.sidebar{width:190px}.main{margin-left:190px;padding:20px}
+.grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.sidebar{position:relative;width:100%;height:auto;padding:15px}
+.brand{margin-bottom:12px}
+.nav{display:inline-block;padding:9px;margin:3px;font-size:12px}
+.main{margin-left:0;padding:16px}
+.grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.card{padding:14px}
+.top h1{font-size:20px}
+}
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+<div class="brand">☁ SPY<span>CLOUD</span></div>
+<a class="nav active" href="#dashboard">▦ Dashboard</a>
+<a class="nav" href="#servers">▣ My Servers</a>
+<a class="nav" href="#resources">◈ Resources</a>
+<a class="nav" href="#admin">⚙ Administration</a>
+<a class="nav" href="#support">◉ Support</a>
+</aside>
+
+<main class="main">
+<header class="top">
+<h1>Dashboard</h1>
+<span class="tag">DEMO PANEL</span>
+</header>
+
+<section class="welcome" id="dashboard">
+<h2>Welcome to SPYCLOUD ☁️</h2>
+<p class="muted">Manage your Minecraft hosting experience from one place.</p>
+</section>
+
+<section class="grid">
+<div class="card">
+<div class="icon">▣</div>
+<p>Total Servers</p>
+<h3>02</h3>
+</div>
+<div class="card">
+<div class="icon">⚡</div>
+<p>Running Servers</p>
+<h3>01</h3>
+</div>
+<div class="card">
+<div class="icon">◈</div>
+<p>RAM Allocated</p>
+<h3>8 GB</h3>
+</div>
+<div class="card">
+<div class="icon">♙</div>
+<p>Total Users</p>
+<h3>12</h3>
+</div>
+</section>
+
+<h2 class="section" id="servers">My Minecraft Servers</h2>
+
+<div class="server">
+<div class="server-head">
+<div>
+<h3>SPYCLOUD Survival</h3>
+<p class="muted">Paper • Minecraft Java</p>
+</div>
+<span class="status">● Demo Online</span>
+</div>
+<div class="details">
+<span>RAM: 4 GB</span>
+<span>CPU: Demo</span>
+<span>Port: Example</span>
+</div>
+</div>
+
+<div class="server">
+<div class="server-head">
+<div>
+<h3>SPYCLOUD Lobby</h3>
+<p class="muted">Paper • Minecraft Java</p>
+</div>
+<span class="status offline">● Demo Offline</span>
+</div>
+<div class="details">
+<span>RAM: 4 GB</span>
+<span>CPU: Demo</span>
+<span>Port: Example</span>
+</div>
+</div>
+
+<div class="admin" id="admin">
+<h2>Administration</h2>
+<p class="muted">Admin tools will be connected to the secure backend in a future version.</p>
+<button onclick="alert('SPYCLOUD is currently a frontend demo. No server action was performed.')">Admin Preview</button>
+</div>
+
+<div class="admin" id="resources">
+<h2>Resource Management</h2>
+<p class="muted">Live CPU, RAM and storage monitoring will be available after backend integration.</p>
+</div>
+
+<div class="admin" id="support">
+<h2>Support</h2>
+<p class="muted">SPYCLOUD support centre — Coming Soon.</p>
+</div>
+
+<footer class="footer">
+© 2027 SPYCLOUD Hosting. All rights reserved.
+<br><br>POWERING YOUR MINECRAFT WORLD.
+</footer>
+</main>
+
+</body>
+</html>
