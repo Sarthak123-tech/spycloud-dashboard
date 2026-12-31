@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPYCLOUD Login</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;display:grid;place-items:center;
+font-family:Arial;background:#0b1020;color:white;padding:20px
+}
+.login{
+width:100%;max-width:390px;background:#151e31;
+padding:32px;border-radius:18px;border:1px solid #34405a
+}
+h1{color:#b9a1ff;text-align:center}
+p{text-align:center;color:#9ba8bf}
+label{display:block;margin:18px 0 8px}
+input{
+width:100%;padding:14px;background:#0b1020;
+border:1px solid #394761;border-radius:9px;color:white
+}
+button{
+width:100%;padding:14px;margin-top:24px;
+border:0;border-radius:9px;background:#8b5cf6;
+color:white;font-weight:bold;font-size:16px
+}
+a{color:#b9a1ff}
+.note{font-size:12px;line-height:1.6;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="login">
+<h1>☁ SPYCLOUD</h1>
+<p>Welcome back to your hosting panel</p>
+
+<form id="loginForm">
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Enter password" required>
+
+<button type="submit">Login to Dashboard</button>
+</form>
+
+<p class="note">
+New to SPYCLOUD? Registration coming soon.
+</p>
+<p class="note">
+Demo interface only. Authentication is not connected.
+</p>
+</div>
+<script>
+document.getElementById("loginForm").addEventListener("submit",e=>{
+e.preventDefault();
+alert("Demo only: Login backend is not connected yet.");
+});
+</script>
+</body>
+</html>
